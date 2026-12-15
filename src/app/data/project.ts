@@ -47,7 +47,7 @@ export const PROJECTS: Project[] = [
     links: [
       {
         label: 'Project report (PDF)',
-        url: 'https://chaps37.github.io/portfolio-projects-/Departamental%20Store%20Report.pdf',
+        url: 'Departamental Store Report.pdf',
       },
     ],
   },
