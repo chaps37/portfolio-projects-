@@ -1,0 +1,78 @@
+:host {
+  display: block;
+}
+ 
+.card {
+  display: flex;
+  flex-direction: column;
+
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px;
+  transition: transform 0.15s, box-shadow 0.15s;
+  border-top: 4px solid var(--accent);
+}
+
+.type { color: var(--accent-2); }
+
+.chips li {
+  background: var(--chip);
+  color: var(--accent);
+  border-color: transparent;
+  font-weight: 500;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.type {
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0 0 6px;
+}
+
+h3 { margin: 0 0 4px; font-size: 1.3rem; }
+.tagline { color: var(--muted); margin: 0 0 12px; }
+ul { padding-left: 20px; margin: 0 0 12px; }
+
+.chips {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+}
+
+.chips li {
+  font-size: 0.82rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f1f0ea;
+  border: 1px solid var(--line);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: auto;
+  font-weight: 600;
+}
+
+.links a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+}

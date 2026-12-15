@@ -1,0 +1,27 @@
+<article class="card">
+  <p class="type">{{ project().type }}</p>
+  <h3>{{ project().title }}</h3>
+  <p class="tagline">{{ project().tagline }}</p>
+  <p>{{ project().description }}</p>
+
+  <ul>
+    @for (h of project().highlights; track h) {
+      <li>{{ h }}</li>
+    }
+  </ul>
+
+  <ul class="chips">
+    @for (t of project().tech; track t) {
+      <li>{{ t }}</li>
+    }
+  </ul>
+
+  <div class="links">
+    @for (l of project().links; track l.url) {
+    <a [href]="l.url" target="_blank" rel="noopener">{{ l.label }}</a>
+  }
+
+  </div>
+
+  
+</article>

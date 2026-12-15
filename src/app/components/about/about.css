@@ -1,0 +1,8 @@
+p {
+  max-width: 68ch;
+  margin: 0 0 14px;
+}
+:host {
+  display: block;
+}
+

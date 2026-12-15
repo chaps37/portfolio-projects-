@@ -1,0 +1,10 @@
+<section id="projects">
+    <h2> Projects </h2>
+    <div class="grid">
+         @for (p of projects; track p.title) {
+    <app-project-card [project]="p" />
+  }
+        
+    </div>
+    
+</section>

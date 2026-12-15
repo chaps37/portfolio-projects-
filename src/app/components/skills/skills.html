@@ -1,0 +1,16 @@
+<section id="skills">
+    <h2> Skills </h2>
+    <div class="groups">
+        @for (g of groups; track g.name) {
+            <div>
+                <h3> {{g.name}} </h3>
+                <ul class="chips">
+                    @for (s of g.items; track s) {
+                        <li> {{ s }} </li>
+                        
+                    }
+                </ul>
+            </div>
+        }
+    </div>
+</section>
